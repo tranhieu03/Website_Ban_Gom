@@ -1,0 +1,694 @@
+<!doctype html>
+<html lang="vi">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>Ceramia Studio | Gốm thủ công Bát Tràng</title>
+    <meta
+      name="description"
+      content="Ceramia Studio làm gốm thủ công theo mẻ nhỏ tại Bát Tràng: bát, tô, đĩa, bình hoa và bộ trà dùng hằng ngày."
+    />
+    <link rel="preload" href="assets/hero-ceramic.png" as="image" />
+    <link rel="stylesheet" href="styles.css" />
+  </head>
+  <body>
+    <header class="site-header" id="home">
+      <a class="brand" href="#home" aria-label="Ceramia">
+        <span class="brand-mark" aria-hidden="true"><span></span></span>
+        <span class="brand-name">CERAMIA</span>
+      </a>
+
+      <nav class="site-nav" aria-label="Điều hướng chính">
+        <a href="#products">Sản phẩm</a>
+        <a href="#story">Câu chuyện</a>
+        <a href="#care">Chăm sóc gốm</a>
+        <a href="#newsletter">Liên hệ</a>
+      </nav>
+
+      <a class="cart-link" href="#products">Giỏ hàng (0)</a>
+    </header>
+
+    <main>
+      <div class="ambient-canvas" aria-hidden="true">
+        <img class="ambient ambient-one" src="assets/product-plate.png" alt="" />
+        <img class="ambient ambient-two" src="assets/category-teapot.png" alt="" />
+        <img class="ambient ambient-three" src="assets/newsletter-bowl.png" alt="" />
+        <img class="ambient ambient-four" src="assets/product-vase.png" alt="" />
+        <img class="ambient ambient-five" src="assets/product-bowls.png" alt="" />
+      </div>
+
+      <section class="hero" aria-labelledby="hero-title">
+        <div class="hero-copy">
+          <span class="eyebrow">Xưởng gốm Bát Tràng</span>
+          <h1 id="hero-title">Gốm thủ công cho những bữa chậm</h1>
+          <div class="hero-ritual" aria-hidden="true">
+            <span>Đất</span>
+            <span>Lửa</span>
+            <span>Men</span>
+            <span>Tay</span>
+          </div>
+          <p>
+            Ceramia Studio làm gốm theo mẻ nhỏ tại Bát Tràng, chọn đất sét lọc kỹ,
+            phối men tro và men rạn để tạo ra những món đồ dùng được mỗi ngày.
+          </p>
+          <div class="hero-proof" aria-label="Thông tin nhanh">
+            <span>01</span>
+            <strong>Nhận đặt theo mẻ nhỏ, đóng gói chống vỡ và giao toàn quốc</strong>
+          </div>
+          <div class="hero-actions">
+            <a class="solid-button" href="#products">Mua sản phẩm</a>
+            <button class="ghost-button product-modal-trigger" type="button" data-product="teapot">
+              Xem ấm trà nổi bật
+            </button>
+          </div>
+        </div>
+
+        <div class="hero-media">
+          <div class="gold-shape" aria-hidden="true"></div>
+          <svg class="hero-kintsugi" viewBox="0 0 720 620" aria-hidden="true">
+            <path d="M78 56 C180 120 165 216 282 264 C390 310 408 418 540 474 C604 502 628 548 666 590" />
+            <path d="M282 264 C244 332 198 358 140 380" />
+            <path d="M540 474 C500 510 484 554 464 606" />
+          </svg>
+          <img
+            src="assets/hero-ceramic.png"
+            width="605"
+            height="590"
+            alt="Bình gốm men rạn đặt trên nền đá"
+          />
+          <div class="kiln-panel" aria-label="Thông tin mẻ nung">
+            <span>Mẻ nung tháng 06</span>
+            <strong>1.240°C</strong>
+            <small>men tro / rạn vàng / an toàn thực phẩm</small>
+          </div>
+          <div class="hero-thumbs" aria-hidden="true">
+            <img src="assets/product-teapot.png" alt="" />
+            <img src="assets/product-plate.png" alt="" />
+            <img src="assets/story-wheel.png" alt="" />
+          </div>
+        </div>
+      </section>
+
+      <section class="product-catalog" id="products" aria-labelledby="products-title">
+        <div class="section-head">
+          <div>
+            <span class="eyebrow">Danh sách sản phẩm</span>
+            <h2 id="products-title">Bộ sưu tập đang có tại xưởng.</h2>
+          </div>
+          <div class="catalog-tools" aria-label="Lọc sản phẩm">
+            <button class="is-active" type="button" data-filter="all">Tất cả</button>
+            <button type="button" data-filter="table">Bàn ăn</button>
+            <button type="button" data-filter="tea">Trà đạo</button>
+            <button type="button" data-filter="decor">Trang trí</button>
+            <button type="button" data-filter="gift">Quà tặng</button>
+          </div>
+        </div>
+
+        <div class="product-grid">
+          <article class="product-card" data-category="table">
+            <button type="button" data-product="bowls">
+              <img src="assets/product-bowls.png" alt="Bộ bát cơm men rạn" />
+              <span>Bàn ăn</span>
+              <strong>Bộ bát cơm men rạn</strong>
+              <small>480.000 đ</small>
+            </button>
+          </article>
+
+          <article class="product-card" data-category="decor">
+            <button type="button" data-product="vase">
+              <img src="assets/product-vase.png" alt="Bình hoa men tro" />
+              <span>Trang trí</span>
+              <strong>Bình hoa men tro</strong>
+              <small>720.000 đ</small>
+            </button>
+          </article>
+
+          <article class="product-card" data-category="gift">
+            <button type="button" data-product="plate">
+              <img src="assets/product-plate.png" alt="Đĩa sen kintsugi" />
+              <span>Quà tặng</span>
+              <strong>Đĩa sen kintsugi</strong>
+              <small>560.000 đ</small>
+            </button>
+          </article>
+
+          <article class="product-card is-featured" data-category="tea">
+            <button type="button" data-product="teapot">
+              <img src="assets/product-teapot.png" alt="Ấm trà men nâu Bát Tràng" />
+              <span>Trà đạo</span>
+              <strong>Ấm trà men nâu Bát Tràng</strong>
+              <small>790.000 đ</small>
+            </button>
+          </article>
+
+          <article class="product-card" data-category="tea">
+            <button type="button" data-product="tea-set">
+              <img src="assets/category-teapot.png" alt="Bộ trà đá mộc 3 món" />
+              <span>Trà đạo</span>
+              <strong>Bộ trà đá mộc 3 món</strong>
+              <small>1.350.000 đ</small>
+            </button>
+          </article>
+
+          <article class="product-card" data-category="table">
+            <button type="button" data-product="bowl">
+              <img src="assets/newsletter-bowl.png" alt="Tô ramen men vàng" />
+              <span>Bàn ăn</span>
+              <strong>Tô ramen men vàng</strong>
+              <small>640.000 đ</small>
+            </button>
+          </article>
+        </div>
+      </section>
+
+      <section class="story-panel" id="story" aria-labelledby="story-title">
+        <div class="story-media">
+          <img src="assets/story-wheel.png" alt="Bàn tay nghệ nhân tạo hình gốm" />
+        </div>
+        <div class="story-copy">
+          <span class="eyebrow">Câu chuyện đất</span>
+          <h2 id="story-title">Từ bàn xoay Bát Tràng đến bàn ăn của bạn.</h2>
+          <p>
+            Mỗi mẻ gốm của Ceramia được tạo hình, phơi, tráng men và nung qua
+            nhiều công đoạn. Chúng tôi giữ lại những khác biệt nhỏ của bề mặt men
+            để mỗi món có một dấu vân riêng, nhưng vẫn đủ bền cho sinh hoạt hằng ngày.
+          </p>
+          <div class="story-points">
+            <div>
+              <strong>21-28 ngày</strong>
+              <span>cho một mẻ sản xuất nhỏ</span>
+            </div>
+            <div>
+              <strong>Men an toàn</strong>
+              <span>kiểm tra trước khi đóng gói</span>
+            </div>
+            <div>
+              <strong>Giao toàn quốc</strong>
+              <span>đóng hộp chống sốc nhiều lớp</span>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <section class="care-newsletter" id="care" aria-labelledby="care-title">
+        <div>
+          <span class="eyebrow">Chăm sóc gốm</span>
+          <h2 id="care-title">Dùng gốm bền hơn bằng vài thói quen nhỏ.</h2>
+          <ul class="care-list">
+            <li>Rửa bằng tay với khăn mềm, hạn chế miếng cọ kim loại.</li>
+            <li>Không sốc nhiệt đột ngột từ tủ lạnh sang nước sôi.</li>
+            <li>Để khô hoàn toàn trước khi xếp chồng hoặc cất vào tủ.</li>
+          </ul>
+        </div>
+
+        <form class="newsletter" id="newsletter" aria-label="Đăng ký nhận tin">
+          <span class="eyebrow">Lịch mở lò</span>
+          <h2>Nhận thông báo mẻ gốm mới và ưu đãi đặt trước.</h2>
+          <label class="sr-only" for="email">Email</label>
+          <div class="newsletter-row">
+            <input id="email" name="email" type="email" autocomplete="email" placeholder="Email của bạn" />
+            <button class="solid-button" type="submit">Đăng ký</button>
+          </div>
+        </form>
+      </section>
+    </main>
+
+    <footer class="site-footer">
+      <div class="footer-main">
+        <div class="footer-brand-block">
+          <a class="brand footer-brand" href="#home" aria-label="Ceramia">
+            <span class="brand-mark" aria-hidden="true"><span></span></span>
+            <span class="brand-name">CERAMIA</span>
+          </a>
+          <p>Xưởng gốm thủ công tại Bát Tràng, làm sản phẩm theo mẻ nhỏ cho bàn ăn, bàn trà và quà tặng doanh nghiệp.</p>
+        </div>
+
+        <nav class="footer-column" aria-label="Danh mục cuối trang">
+          <strong>Khám phá</strong>
+          <a href="#products">Sản phẩm</a>
+          <a href="#story">Câu chuyện</a>
+          <a href="#care">Chăm sóc gốm</a>
+          <a href="admin.html">Quản trị</a>
+        </nav>
+
+        <div class="footer-column">
+          <strong>Xưởng Ceramia</strong>
+          <span>Ngõ 12 Lò Gốm, Bát Tràng, Gia Lâm, Hà Nội</span>
+          <span>09:00 - 18:00</span>
+          <a href="mailto:hello@ceramia.vn">hello@ceramia.vn</a>
+        </div>
+
+        <div class="footer-column">
+          <strong>Theo dõi</strong>
+          <a href="https://facebook.com/" target="_blank" rel="noreferrer">Facebook</a>
+          <a href="https://instagram.com/" target="_blank" rel="noreferrer">Instagram</a>
+          <a href="tel:+84901236879">0901 236 879</a>
+        </div>
+      </div>
+
+      <div class="footer-bottom">
+        <span>© 2026 Ceramia Studio.</span>
+        <span>Đổi trả trong 7 ngày nếu sản phẩm lỗi do vận chuyển hoặc sản xuất.</span>
+      </div>
+    </footer>
+
+    <aside class="contact-float" aria-label="Liên hệ nhanh">
+      <a class="contact-bubble contact-facebook" href="https://facebook.com/" target="_blank" rel="noreferrer" aria-label="Facebook Ceramia">
+        <span class="contact-label">Facebook</span>
+        <svg viewBox="0 0 24 24" aria-hidden="true">
+          <path d="M14.2 8.2V6.9c0-.7.5-1.1 1.2-1.1h1.8V2.7h-2.6c-2.9 0-4.5 1.7-4.5 4.2v1.3H7.5v3.2h2.6v9.9h4.1v-9.9h2.8l.4-3.2h-3.2Z" />
+        </svg>
+      </a>
+      <a class="contact-bubble contact-instagram" href="https://instagram.com/" target="_blank" rel="noreferrer" aria-label="Instagram Ceramia">
+        <span class="contact-label">Instagram</span>
+        <svg viewBox="0 0 24 24" aria-hidden="true">
+          <path d="M7.7 2.8h8.6c2.7 0 4.9 2.2 4.9 4.9v8.6c0 2.7-2.2 4.9-4.9 4.9H7.7c-2.7 0-4.9-2.2-4.9-4.9V7.7c0-2.7 2.2-4.9 4.9-4.9Zm8.4 3.2H7.9c-1 0-1.9.8-1.9 1.9v8.2c0 1 .8 1.9 1.9 1.9h8.2c1 0 1.9-.8 1.9-1.9V7.9c0-1-.8-1.9-1.9-1.9Zm-4.1 2.4a3.6 3.6 0 1 1 0 7.2 3.6 3.6 0 0 1 0-7.2Zm0 2.2a1.4 1.4 0 1 0 0 2.8 1.4 1.4 0 0 0 0-2.8Zm4-2.4a.9.9 0 1 1 0 1.8.9.9 0 0 1 0-1.8Z" />
+        </svg>
+      </a>
+      <a class="contact-bubble contact-phone" href="tel:+84901236879" aria-label="Gọi Ceramia">
+        <span class="contact-label">0901 236 879</span>
+        <svg viewBox="0 0 24 24" aria-hidden="true">
+          <path d="M6.6 3.3c.5-.3 1.1-.2 1.5.2l2.2 2.8c.3.4.4 1 .1 1.5l-1 1.8c.9 1.8 2.3 3.2 4.1 4.1l1.8-1c.5-.3 1.1-.2 1.5.1l2.8 2.2c.4.4.5 1 .2 1.5l-1.3 2.3c-.4.8-1.3 1.2-2.2 1-6.1-1.1-11-6-12.1-12.1-.2-.9.2-1.8 1-2.2l2.4-1.2Z" />
+        </svg>
+      </a>
+    </aside>
+
+    <div class="product-modal" id="product-modal" aria-hidden="true">
+      <div class="modal-backdrop" data-close-modal></div>
+      <section class="modal-card" role="dialog" aria-modal="true" aria-labelledby="modal-title">
+        <button class="modal-close" type="button" data-close-modal aria-label="Đóng popup">×</button>
+        <div class="modal-media">
+          <img id="modal-image" src="assets/product-teapot.png" alt="" />
+          <div class="modal-thumbs" id="modal-thumbs" aria-label="Ảnh chi tiết sản phẩm"></div>
+        </div>
+        <article class="modal-copy">
+          <span class="eyebrow" id="modal-category">Trà đạo</span>
+          <h2 id="modal-title">Ấm trà men nâu Bát Tràng</h2>
+          <p class="modal-price" id="modal-price">790.000 đ</p>
+          <p class="modal-description" id="modal-description"></p>
+          <dl class="modal-specs" id="modal-specs"></dl>
+          <div class="modal-actions">
+            <label class="quantity-stepper">
+              <span>Số lượng</span>
+              <input type="number" min="1" value="1" aria-label="Số lượng sản phẩm" />
+            </label>
+            <button class="solid-button" type="button">Thêm vào giỏ</button>
+          </div>
+        </article>
+      </section>
+    </div>
+
+    <script>
+      const defaultCategories = [
+        { id: "table", name: "Bàn ăn" },
+        { id: "tea", name: "Trà đạo" },
+        { id: "decor", name: "Trang trí" },
+        { id: "gift", name: "Quà tặng" },
+      ];
+
+      const defaultProducts = {
+        bowls: {
+          id: "bowls",
+          categoryId: "table",
+          category: "Bàn ăn",
+          name: "Bộ bát cơm men rạn",
+          price: "480.000 đ",
+          image: "assets/product-bowls.png",
+          images: ["assets/product-bowls.png", "assets/newsletter-bowl.png", "assets/product-plate.png"],
+          alt: "Bộ bát cơm men rạn",
+          description:
+            "Bộ 3 bát cơm men rạn dành cho bữa ăn hằng ngày. Thành bát vừa tay, lớp men ngà có đường rạn vàng thủ công và được kiểm tra kỹ trước khi đóng gói.",
+          specs: [
+            ["Chất liệu", "Đất sét lọc mịn, men rạn"],
+            ["Bộ gồm", "3 bát đường kính 12.5-13 cm"],
+            ["Sử dụng", "Cơm, canh nhỏ, món tráng miệng"],
+            ["Đóng gói", "Hộp giấy kraft, chèn chống sốc"],
+          ],
+        },
+        vase: {
+          id: "vase",
+          categoryId: "decor",
+          category: "Trang trí",
+          name: "Bình hoa men tro",
+          price: "720.000 đ",
+          image: "assets/product-vase.png",
+          images: ["assets/product-vase.png", "assets/story-wheel.png", "assets/product-plate.png"],
+          alt: "Bình hoa men tro",
+          description:
+            "Bình hoa dáng tròn cổ nhỏ, hợp cắm một nhánh khô, sen đá hoặc đặt độc lập trên kệ. Màu men tro xám nâu biến thiên nhẹ theo từng mẻ nung.",
+          specs: [
+            ["Chất liệu", "Đất sét thô, men tro"],
+            ["Kích thước", "Cao khoảng 18 cm"],
+            ["Hoàn thiện", "Bề mặt lì nhẹ, đáy mài phẳng"],
+            ["Phù hợp", "Bàn console, kệ sách, bàn trà"],
+          ],
+        },
+        plate: {
+          id: "plate",
+          categoryId: "gift",
+          category: "Quà tặng",
+          name: "Đĩa sen kintsugi",
+          price: "560.000 đ",
+          image: "assets/product-plate.png",
+          images: ["assets/product-plate.png", "assets/product-bowls.png", "assets/product-vase.png"],
+          alt: "Đĩa sen kintsugi",
+          description:
+            "Đĩa dáng lá sen với mép uốn tự nhiên, điểm vệt vàng lấy cảm hứng từ kintsugi. Dùng bày bánh, trái cây khô hoặc làm quà tặng nhỏ.",
+          specs: [
+            ["Chất liệu", "Men xám rạn, điểm vàng"],
+            ["Kích thước", "Đường kính khoảng 21 cm"],
+            ["Sử dụng", "Bày bánh, trái cây khô, vật phẩm nhỏ"],
+            ["Quà tặng", "Có thể kèm thiệp viết tay"],
+          ],
+        },
+        teapot: {
+          id: "teapot",
+          categoryId: "tea",
+          category: "Trà đạo",
+          name: "Ấm trà men nâu Bát Tràng",
+          price: "790.000 đ",
+          image: "assets/product-teapot.png",
+          images: ["assets/product-teapot.png", "assets/category-teapot.png", "assets/story-wheel.png", "assets/product-bowls.png"],
+          alt: "Ấm trà men nâu Bát Tràng",
+          description:
+            "Ấm trà thân tròn thấp, vòi rót ngắn và nắp ôm nhẹ. Dáng ấm phù hợp bàn trà 2-4 người, lớp men nâu tro có sắc độ thay đổi theo ánh sáng.",
+          specs: [
+            ["Chất liệu", "Đất sét lọc mịn, men nâu tro"],
+            ["Dung tích", "Khoảng 420 ml"],
+            ["Kích thước", "17 x 11 x 10 cm"],
+            ["Hoàn thiện", "Men an toàn thực phẩm, lọc rót trước khi giao"],
+          ],
+        },
+        "tea-set": {
+          id: "tea-set",
+          categoryId: "tea",
+          category: "Trà đạo",
+          name: "Bộ trà đá mộc 3 món",
+          price: "1.350.000 đ",
+          image: "assets/category-teapot.png",
+          images: ["assets/category-teapot.png", "assets/product-teapot.png", "assets/story-wheel.png"],
+          alt: "Bộ trà đá mộc 3 món",
+          description:
+            "Bộ trà gồm ấm nhỏ và hai chén thấp, phối sắc men xám đá cho những buổi trà chậm. Phù hợp làm quà tân gia hoặc quà đối tác.",
+          specs: [
+            ["Bộ gồm", "1 ấm, 2 chén, 1 khay nhỏ"],
+            ["Dung tích", "380 ml"],
+            ["Tông men", "Xám đá, nâu khói"],
+            ["Đóng gói", "Hộp quà kraft, chèn chống vỡ"],
+          ],
+        },
+        bowl: {
+          id: "bowl",
+          categoryId: "table",
+          category: "Bàn ăn",
+          name: "Tô ramen men vàng",
+          price: "640.000 đ",
+          image: "assets/newsletter-bowl.png",
+          images: ["assets/newsletter-bowl.png", "assets/product-bowls.png", "assets/product-plate.png"],
+          alt: "Tô ramen men vàng",
+          description:
+            "Tô sâu lòng dùng cho ramen, bún, salad hoặc món nước vừa. Vệt men vàng chảy quanh thành tô tạo điểm nhấn nhưng vẫn dễ phối với bát đĩa khác.",
+          specs: [
+            ["Chất liệu", "Men sáng, vệt vàng thủ công"],
+            ["Kích thước", "Đường kính khoảng 18 cm"],
+            ["Dung tích", "Phù hợp khẩu phần 1 người"],
+            ["Bảo quản", "Rửa tay, tránh sốc nhiệt trực tiếp"],
+          ],
+        },
+      };
+
+      const STORAGE_KEYS = {
+        categories: "ceramia.v2.categories",
+        products: "ceramia.v2.products",
+      };
+
+      function readStoredArray(key) {
+        try {
+          const value = JSON.parse(localStorage.getItem(key) || "null");
+          return Array.isArray(value) ? value : null;
+        } catch (error) {
+          return null;
+        }
+      }
+
+      function escapeHtml(value) {
+        return String(value ?? "")
+          .replaceAll("&", "&amp;")
+          .replaceAll("<", "&lt;")
+          .replaceAll(">", "&gt;")
+          .replaceAll('"', "&quot;")
+          .replaceAll("'", "&#039;");
+      }
+
+      function categoryNameById(categoryId, categoryName) {
+        return categories.find((category) => category.id === categoryId)?.name || categoryName || "Sản phẩm";
+      }
+
+      function categoryIdByProduct(product) {
+        if (product.categoryId) return product.categoryId;
+        return categories.find((category) => category.name === product.category)?.id || "all";
+      }
+
+      function normalizeStoredProducts(storedProducts) {
+        if (!storedProducts) return null;
+        return storedProducts.reduce((collection, product) => {
+          if (!product || !product.id) return collection;
+          collection[product.id] = {
+            ...product,
+            images: Array.isArray(product.images) && product.images.length ? product.images : [product.image].filter(Boolean),
+            specs: Array.isArray(product.specs) ? product.specs : [],
+          };
+          return collection;
+        }, {});
+      }
+
+      let categories = readStoredArray(STORAGE_KEYS.categories) || defaultCategories;
+      let products = normalizeStoredProducts(readStoredArray(STORAGE_KEYS.products)) || defaultProducts;
+
+      function renderCatalogFilters() {
+        const catalogTools = document.querySelector(".catalog-tools");
+        if (!catalogTools) return;
+
+        catalogTools.innerHTML = [
+          '<button class="is-active" type="button" data-filter="all">Tất cả</button>',
+          ...categories.map(
+            (category) =>
+              `<button type="button" data-filter="${escapeHtml(category.id)}">${escapeHtml(category.name)}</button>`
+          ),
+        ].join("");
+      }
+
+      function renderProductCatalog() {
+        const productGrid = document.querySelector(".product-grid");
+        if (!productGrid) return;
+
+        const visibleProducts = Object.values(products).filter((product) => product.status !== "hidden");
+        productGrid.innerHTML = visibleProducts
+          .map((product) => {
+            const image = product.image || product.images?.[0] || "assets/product-teapot.png";
+            const categoryId = categoryIdByProduct(product);
+            const categoryName = categoryNameById(categoryId, product.category);
+            return `
+              <article class="product-card" data-category="${escapeHtml(categoryId)}">
+                <button type="button" data-product="${escapeHtml(product.id)}">
+                  <img src="${escapeHtml(image)}" alt="${escapeHtml(product.alt || product.name)}" />
+                  <span>${escapeHtml(categoryName)}</span>
+                  <strong>${escapeHtml(product.name)}</strong>
+                  <small>${escapeHtml(product.price)}</small>
+                </button>
+              </article>
+            `;
+          })
+          .join("");
+      }
+
+      function bindProductInteractions() {
+        document.querySelectorAll("[data-product]").forEach((trigger) => {
+          trigger.addEventListener("click", () => openProductModal(trigger.dataset.product));
+        });
+
+        document.querySelectorAll(".product-card button").forEach((cardButton) => {
+          cardButton.addEventListener("pointermove", (event) => {
+            const rect = cardButton.getBoundingClientRect();
+            cardButton.style.setProperty("--mx", `${event.clientX - rect.left}px`);
+            cardButton.style.setProperty("--my", `${event.clientY - rect.top}px`);
+          });
+        });
+      }
+
+      function bindCatalogFilters() {
+        document.querySelectorAll("[data-filter]").forEach((filterButton) => {
+          filterButton.addEventListener("click", () => {
+            const filter = filterButton.dataset.filter;
+            document.querySelectorAll("[data-filter]").forEach((button) => {
+              button.classList.toggle("is-active", button === filterButton);
+            });
+            document.querySelectorAll(".product-card").forEach((card) => {
+              const shouldShow = filter === "all" || card.dataset.category === filter;
+              card.hidden = !shouldShow;
+            });
+          });
+        });
+      }
+
+      renderCatalogFilters();
+      renderProductCatalog();
+
+      const hero = document.querySelector(".hero");
+      if (hero) {
+        hero.addEventListener("pointermove", (event) => {
+          const rect = hero.getBoundingClientRect();
+          const x = (event.clientX - rect.left) / rect.width - 0.5;
+          const y = (event.clientY - rect.top) / rect.height - 0.5;
+          hero.style.setProperty("--hero-x", x.toFixed(3));
+          hero.style.setProperty("--hero-y", y.toFixed(3));
+        });
+
+        hero.addEventListener("pointerleave", () => {
+          hero.style.setProperty("--hero-x", "0");
+          hero.style.setProperty("--hero-y", "0");
+        });
+      }
+
+      const modal = document.querySelector("#product-modal");
+      const modalImage = document.querySelector("#modal-image");
+      const modalCategory = document.querySelector("#modal-category");
+      const modalTitle = document.querySelector("#modal-title");
+      const modalPrice = document.querySelector("#modal-price");
+      const modalDescription = document.querySelector("#modal-description");
+      const modalSpecs = document.querySelector("#modal-specs");
+      const modalThumbs = document.querySelector("#modal-thumbs");
+      let lastFocusedElement = null;
+
+      function setModalImage(src, alt) {
+        modalImage.src = src;
+        modalImage.alt = alt;
+        modalThumbs.querySelectorAll("button").forEach((button) => {
+          button.classList.toggle("is-active", button.dataset.image === src);
+        });
+      }
+
+      function openProductModal(productId) {
+        const product = products[productId];
+        if (!product) return;
+
+        lastFocusedElement = document.activeElement;
+        const galleryImages = product.images || [product.image];
+        modalThumbs.innerHTML = galleryImages
+          .map(
+            (image, index) => `
+              <button class="${index === 0 ? "is-active" : ""}" type="button" data-image="${image}" aria-label="Xem ảnh ${index + 1} của ${product.name}">
+                <img src="${image}" alt="" />
+              </button>
+            `
+          )
+          .join("");
+        modalThumbs.querySelectorAll("button").forEach((button) => {
+          button.addEventListener("click", () => setModalImage(button.dataset.image, product.alt));
+        });
+        setModalImage(galleryImages[0], product.alt);
+        modalCategory.textContent = categoryNameById(categoryIdByProduct(product), product.category);
+        modalTitle.textContent = product.name;
+        modalPrice.textContent = product.price;
+        modalDescription.textContent = product.description;
+        modalSpecs.innerHTML = product.specs
+          .map((spec) => {
+            const label = Array.isArray(spec) ? spec[0] : spec.label;
+            const value = Array.isArray(spec) ? spec[1] : spec.value;
+            return `<div><dt>${escapeHtml(label)}</dt><dd>${escapeHtml(value)}</dd></div>`;
+          })
+          .join("");
+
+        modal.setAttribute("aria-hidden", "false");
+        document.body.classList.add("modal-open");
+        modal.querySelector(".modal-close").focus();
+      }
+
+      function closeProductModal() {
+        modal.setAttribute("aria-hidden", "true");
+        document.body.classList.remove("modal-open");
+        if (lastFocusedElement) lastFocusedElement.focus();
+      }
+
+      bindProductInteractions();
+
+      document.querySelectorAll("[data-close-modal]").forEach((trigger) => {
+        trigger.addEventListener("click", closeProductModal);
+      });
+
+      document.addEventListener("keydown", (event) => {
+        if (event.key === "Escape" && modal.getAttribute("aria-hidden") === "false") {
+          closeProductModal();
+        }
+      });
+
+      bindCatalogFilters();
+
+      const initialProduct = new URLSearchParams(window.location.search).get("product");
+      if (initialProduct) {
+        window.requestAnimationFrame(() => openProductModal(initialProduct));
+      }
+
+      const revealItems = document.querySelectorAll(
+        ".section-head, .product-card, .story-media, .story-copy, .care-newsletter > *"
+      );
+
+      revealItems.forEach((item) => item.classList.add("reveal-item"));
+      document.documentElement.classList.add("reveal-ready");
+
+      if ("IntersectionObserver" in window) {
+        const revealObserver = new IntersectionObserver(
+          (entries) => {
+            entries.forEach((entry) => {
+              if (entry.isIntersecting) {
+                entry.target.classList.add("is-visible");
+                revealObserver.unobserve(entry.target);
+              }
+            });
+          },
+          { threshold: 0.16 }
+        );
+        revealItems.forEach((item) => {
+          const rect = item.getBoundingClientRect();
+          if (rect.top < window.innerHeight * 0.92) {
+            item.classList.add("is-visible");
+          } else {
+            revealObserver.observe(item);
+          }
+        });
+      } else {
+        revealItems.forEach((item) => item.classList.add("is-visible"));
+      }
+
+      let ticking = false;
+      function updateAmbientMotion() {
+        const maxScroll = Math.max(1, document.documentElement.scrollHeight - window.innerHeight);
+        document.documentElement.style.setProperty("--scroll-ratio", (window.scrollY / maxScroll).toFixed(4));
+        ticking = false;
+      }
+
+      window.addEventListener(
+        "scroll",
+        () => {
+          if (!ticking) {
+            window.requestAnimationFrame(updateAmbientMotion);
+            ticking = true;
+          }
+        },
+        { passive: true }
+      );
+      updateAmbientMotion();
+
+      document.querySelector(".newsletter").addEventListener("submit", (event) => {
+        event.preventDefault();
+        const form = event.currentTarget;
+        const email = String(new FormData(form).get("email") || "").trim();
+
+        if (email) {
+          form.reset();
+          window.alert("Cảm ơn bạn đã đăng ký nhận lịch mở lò từ Ceramia Studio.");
+        }
+      });
+    </script>
+  </body>
+</html>

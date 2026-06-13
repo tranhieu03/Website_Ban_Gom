@@ -1,0 +1,251 @@
+<!doctype html>
+<html lang="vi">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>Quản trị Ceramia Studio</title>
+    <meta name="description" content="Quản trị sản phẩm, danh mục và đơn hàng cho Ceramia Studio." />
+    <link rel="stylesheet" href="admin.css" />
+  </head>
+  <body>
+    <header class="admin-header">
+      <a class="brand" href="index.html" aria-label="Về trang Ceramia">
+        <span class="brand-mark" aria-hidden="true"><span></span></span>
+        <span>CERAMIA</span>
+      </a>
+      <nav class="admin-tabs" aria-label="Điều hướng quản trị">
+        <a href="#overview">Tổng quan</a>
+        <a href="#products">Sản phẩm</a>
+        <a href="#categories">Danh mục</a>
+        <a href="#orders">Đơn hàng</a>
+        <a href="#data">Dữ liệu</a>
+      </nav>
+      <a class="view-site" href="index.html">Xem landing page</a>
+    </header>
+
+    <main class="admin-shell">
+      <section class="overview" id="overview" aria-labelledby="overview-title">
+        <div>
+          <span class="eyebrow">Bảng điều khiển</span>
+          <h1 id="overview-title">Vận hành catalog và đơn hàng Ceramia.</h1>
+          <p>
+            Cập nhật sản phẩm, danh mục, ảnh, mô tả và trạng thái đơn hàng. Landing page sẽ hiển thị catalog mới sau khi dữ liệu được lưu.
+          </p>
+        </div>
+        <div class="stats-grid" aria-label="Thống kê nhanh">
+          <article>
+            <span>Sản phẩm</span>
+            <strong id="stat-products">0</strong>
+          </article>
+          <article>
+            <span>Danh mục</span>
+            <strong id="stat-categories">0</strong>
+          </article>
+          <article>
+            <span>Đơn hàng</span>
+            <strong id="stat-orders">0</strong>
+          </article>
+          <article>
+            <span>Doanh thu nháp</span>
+            <strong id="stat-revenue">0 đ</strong>
+          </article>
+        </div>
+      </section>
+
+      <section class="admin-panel" id="products" aria-labelledby="products-title">
+        <div class="panel-head">
+          <div>
+            <span class="eyebrow">Catalog</span>
+            <h2 id="products-title">Sản phẩm</h2>
+          </div>
+          <button class="ghost-button" type="button" id="clear-product-form">Tạo sản phẩm mới</button>
+        </div>
+
+        <div class="split-layout">
+          <form class="admin-form" id="product-form">
+            <input type="hidden" id="product-id" />
+            <div class="form-grid">
+              <label>
+                Tên sản phẩm
+                <input id="product-name" required placeholder="Ví dụ: Bình hoa men tro" />
+              </label>
+              <label>
+                Danh mục
+                <select id="product-category" required></select>
+              </label>
+              <label>
+                Giá
+                <input id="product-price" required placeholder="720.000 đ" />
+              </label>
+              <label>
+                Trạng thái
+                <select id="product-status">
+                  <option value="active">Đang hiển thị</option>
+                  <option value="hidden">Ẩn khỏi landing page</option>
+                </select>
+              </label>
+            </div>
+
+            <label>
+              Ảnh chính bằng URL
+              <input id="product-image" placeholder="assets/product-vase.png hoặc link ảnh sản phẩm" />
+            </label>
+
+            <label>
+              Tải ảnh từ máy
+              <input id="product-files" type="file" accept="image/*" multiple />
+            </label>
+
+            <label>
+              Ảnh phụ bằng URL, mỗi dòng một ảnh
+              <textarea id="product-images" rows="3" placeholder="assets/product-vase.png&#10;assets/product-plate.png"></textarea>
+            </label>
+
+            <label>
+              Mô tả sản phẩm
+              <textarea id="product-description" rows="5" required placeholder="Mô tả chất men, dáng, công năng, cách đóng gói..."></textarea>
+            </label>
+
+            <label>
+              Thông số, mỗi dòng theo dạng "Nhãn: Giá trị"
+              <textarea id="product-specs" rows="4" placeholder="Chất liệu: Đất sét lọc mịn&#10;Kích thước: Cao 18 cm"></textarea>
+            </label>
+
+            <div class="form-actions">
+              <button class="solid-button" type="submit">Lưu sản phẩm</button>
+              <button class="ghost-button" type="button" id="delete-product">Xóa sản phẩm</button>
+            </div>
+          </form>
+
+          <div class="table-card">
+            <div class="table-toolbar">
+              <input id="product-search" placeholder="Tìm sản phẩm..." />
+              <select id="product-filter"></select>
+            </div>
+            <div class="product-admin-grid" id="product-list"></div>
+          </div>
+        </div>
+      </section>
+
+      <section class="admin-panel" id="categories" aria-labelledby="categories-title">
+        <div class="panel-head">
+          <div>
+            <span class="eyebrow">Phân loại</span>
+            <h2 id="categories-title">Danh mục sản phẩm</h2>
+          </div>
+        </div>
+
+        <div class="split-layout compact">
+          <form class="admin-form" id="category-form">
+            <input type="hidden" id="category-edit-id" />
+            <label>
+              Tên danh mục
+                <input id="category-name" required placeholder="Ví dụ: Bình hoa decor" />
+            </label>
+            <label>
+              Mã danh mục
+                <input id="category-id" placeholder="binh-hoa-decor" />
+            </label>
+            <label>
+              Mô tả ngắn
+                <textarea id="category-description" rows="3" placeholder="Nhóm sản phẩm dành cho bàn console, kệ sách..."></textarea>
+            </label>
+            <div class="form-actions">
+              <button class="solid-button" type="submit">Lưu danh mục</button>
+              <button class="ghost-button" type="button" id="clear-category-form">Tạo danh mục mới</button>
+            </div>
+          </form>
+
+          <div class="table-card">
+            <div class="data-list" id="category-list"></div>
+          </div>
+        </div>
+      </section>
+
+      <section class="admin-panel" id="orders" aria-labelledby="orders-title">
+        <div class="panel-head">
+          <div>
+            <span class="eyebrow">Vận hành</span>
+            <h2 id="orders-title">Đơn hàng</h2>
+          </div>
+        </div>
+
+        <div class="split-layout compact">
+          <form class="admin-form" id="order-form">
+            <div class="form-grid">
+              <label>
+                Khách hàng
+                <input id="order-customer" required placeholder="Tên khách hàng" />
+              </label>
+              <label>
+                Số điện thoại
+                <input id="order-phone" required placeholder="090..." />
+              </label>
+            </div>
+            <label>
+              Sản phẩm
+              <select id="order-product" required></select>
+            </label>
+            <div class="form-grid">
+              <label>
+                Tổng tiền
+                <input id="order-total" required placeholder="1.350.000 đ" />
+              </label>
+              <label>
+                Trạng thái
+                <select id="order-status">
+                  <option value="new">Mới</option>
+                  <option value="confirmed">Đã xác nhận</option>
+                  <option value="shipping">Đang giao</option>
+                  <option value="done">Hoàn tất</option>
+                  <option value="cancelled">Đã hủy</option>
+                </select>
+              </label>
+            </div>
+            <label>
+              Ghi chú
+              <textarea id="order-note" rows="3" placeholder="Địa chỉ, yêu cầu đóng gói, thời gian giao..."></textarea>
+            </label>
+            <button class="solid-button" type="submit">Tạo đơn hàng</button>
+          </form>
+
+          <div class="table-card">
+            <div class="table-toolbar">
+              <input id="order-search" placeholder="Tìm đơn hàng..." />
+              <select id="order-filter">
+                <option value="all">Tất cả trạng thái</option>
+                <option value="new">Mới</option>
+                <option value="confirmed">Đã xác nhận</option>
+                <option value="shipping">Đang giao</option>
+                <option value="done">Hoàn tất</option>
+                <option value="cancelled">Đã hủy</option>
+              </select>
+            </div>
+            <div class="order-list" id="order-list"></div>
+          </div>
+        </div>
+      </section>
+
+      <section class="admin-panel" id="data" aria-labelledby="data-title">
+        <div class="panel-head">
+          <div>
+            <span class="eyebrow">Sao lưu</span>
+            <h2 id="data-title">Dữ liệu</h2>
+          </div>
+        </div>
+        <div class="data-actions">
+          <button class="solid-button" type="button" id="export-data">Xuất JSON</button>
+          <label class="file-button">
+            Nhập JSON
+            <input id="import-data" type="file" accept="application/json" />
+          </label>
+          <button class="ghost-button danger" type="button" id="reset-data">Khôi phục dữ liệu mẫu</button>
+        </div>
+        <textarea id="export-output" rows="8" readonly placeholder="Dữ liệu xuất sẽ hiện ở đây..."></textarea>
+      </section>
+    </main>
+
+    <div class="toast" id="toast" role="status" aria-live="polite"></div>
+    <script src="admin.js"></script>
+  </body>
+</html>
